@@ -1,0 +1,1 @@
+KCCSS is currently licensed under the MIT license. We are open to change it to a different license, or to add another license.
