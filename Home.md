@@ -9,6 +9,8 @@ KCCSS was inspired by the Common Vulnerability Scoring System ([CVSS](https://ww
 On this site, you’ll find a lot of detailed information about KCCSS, resources to contribute and use KCCSS, including [kube-scan](https://github.com/octarinesec/kube-scan), a security scanner that implements KCCSS to display the risk score of each workload.
 
 # Content
-* Anatomy of a rule
-* KCCSS and CVSS
+* [Anatomy of a rule](https://github.com/octarinesec/kccss/wiki/Anatomy-of-a-rule)
+* Score formula
+* How to contribute
+* [KCCSS and CVSS](https://github.com/octarinesec/kccss/wiki/KCCSS-and-CVSS)
 * [kube-scan](https://github.com/octarinesec/kube-scan)
