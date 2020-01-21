@@ -62,6 +62,8 @@ Description of the attack vector
 The potential scope of the impact
     * impact: "Host"\
 None (container), Host or Cluster
+    * category: "Workload Isolation"\
+The category of risk: Workload Isolation (I), Network Lateral Movement (L), Network Sniffing/MiTM (S), Network Exposure (N), Kubernetes Privilege Escalation (P), Secret Exposure (E), All (*)
     * description: ""\
 Description of the potential scope of the impact
 * vector: "C:H/I:L/A:L/E:M/AV:L/S:H"\
@@ -110,5 +112,9 @@ The following attributes are the same used in CVSS:
     * impact: "High"
     * description: "A seccomp policy can be used to restrict the system calls and prevent processes from grabbing additional CPU or memory resources."
 * attackVector: "Local"
-* scope: "Host"
+* scope: 
+    * impact: "Host"\
+None (container), Host or Cluster
+    * category: "Workload Isolation"\
+The category of risk: Workload Isolation (I), Network Lateral Movement (L), Network Sniffing/MiTM (S), Network Exposure (N), Kubernetes Privilege Escalation (P), Secret Exposure (E), All (*)
 * vector: "MC:H/MI:H/MA:H/AV:L/S:H"
